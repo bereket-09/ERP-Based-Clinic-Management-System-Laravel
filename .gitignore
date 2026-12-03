@@ -48,3 +48,7 @@ next-env.d.ts
 
 # local editor/agent config
 /.claude/settings.local.json
+
+# LibreOffice/Office lock files
+.~lock.*
+.~*
